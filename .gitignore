@@ -1,0 +1,3 @@
+# Don't track data.zip and the files in data/*
+data.zip
+data/*
